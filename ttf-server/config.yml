@@ -1,0 +1,13 @@
+ttf_host: 0.0.0.0
+ttf_port: 3424
+
+ttf_key: asdf
+
+ttf_postgres_host: 
+ttf_postgres_db_name: 
+ttf_postgres_user: 
+ttf_postgres_password: 
+
+ttf_log_file: ttf.log
+ttf_print_logs: true
+ttf_write_logs: true
